@@ -1,0 +1,210 @@
+jdts_1:
+  dts_name: jdts_1
+  dts_path: /home/thiagodepaulo/exp/sae_stm/data/jdts_1/
+  vocab_file: dts_vocab.txt
+  prefix_columns:
+  - user_
+  train:
+    df_file: dts_train.jsonl
+    text_file: dts_texts.json
+    emb_file: dts_embeddings.npy
+    bow_file: dts_bow.npz
+  dev:
+    df_file: dts_test.jsonl
+    text_file: dts_texts.json
+    emb_file: dts_embeddings.npy
+    bow_file: dts_bow.npz
+  test:
+    df_file: dts_test.jsonl
+    text_file: dts_texts.json
+    emb_file: dts_embeddings.npy
+    bow_file: dts_bow.npz
+prism:
+  dts_name: prism
+  dts_path: /home/thiagodepaulo/exp/delta/data/prism
+  prefix_columns:
+  - preference__
+  - english_proficiency__
+  - marital__
+  - education__
+  - employment__
+  - age__
+  - gender__
+  vocab_file: vocab.txt
+  train:
+    df_file: df_train.parquet
+    text_file: texts_train.json
+    emb_file: emb_train.npy
+    bow_file: bow_train.npz
+  dev:
+    df_file: df_eval.parquet
+    text_file: texts_eval.json
+    emb_file: emb_eval.npy
+    bow_file: bow_dev.npz
+  test:
+    df_file: df_test_seen.parquet
+    text_file: texts_test_seen.json
+    emb_file: emb_test_seen.npy
+    bow_file: bow_test_seen.npz
+  test_unseen:
+    df_file: df_test_unseen.parquet
+    text_file: texts_test_unseen.json
+    emb_file: emb_test_unseen.npy
+    bow_file: bow_test_unseen.npz
+psoup:
+  dts_name: psoup
+  dts_path: /home/thiagodepaulo/exp/delta/data/psoup
+  vocab_file: vocab.txt
+  prefix_columns:
+  - user_
+  train:
+    df_file: psoup_train_with_emb_uid_user_ohe.parquet
+    text_file: texts_train.json
+    emb_file: emb_train.npy
+    bow_file: bow_train.npz
+  test:
+    df_file: psoup_test_with_emb_uid_user_ohe.parquet
+    text_file: texts_test.json
+    emb_file: emb_test.npy
+    bow_file: bow_test.npz
+simpler:
+  dts_name: simpler
+  dts_path: /home/thiagodepaulo/exp/delta/data/simpler
+  vocab_file: vocab.txt
+  prefix_columns:
+  - user_
+  train:
+    df_file: dataset_pairwise_preferences_train_with_emb_and_ohe.parquet
+    text_file: texts_train.json
+    emb_file: emb_train.npy
+    bow_file: bow_train.npz
+  dev:
+    df_file: dataset_pairwise_preferences_dev_with_emb_and_ohe.parquet
+    text_file: texts_dev.json
+    emb_file: emb_dev.npy
+    bow_file: bow_dev.npz
+  test:
+    df_file: dataset_pairwise_preferences_test_with_emb_and_ohe.parquet
+    text_file: texts_test.json
+    emb_file: emb_test.npy
+    bow_file: bow_test.npz
+chatbot_arena:
+  dts_name: chatbot_arena
+  dts_path: /home/thiagodepaulo/exp/sae_stm/data/chatbot_arena
+  vocab_file: vocab.txt
+  prefix_columns: []
+  train:
+    df_file: df_train.jsonl
+    text_file: texts_train.json
+    emb_file: emb_train.npy
+    bow_file: bow_train.npz
+  dev:
+    df_file: df_val.jsonl
+    text_file: texts_val.json
+    emb_file: emb_val.npy
+    bow_file: bow_val.npz
+  test:
+    df_file: df_test.jsonl
+    text_file: texts_test.json
+    emb_file: emb_test.npy
+    bow_file: bow_test.npz
+community_alignment:
+  dts_name: community_alignment
+  dts_path: /home/thiagodepaulo/exp/sae_stm/data/community_alignment
+  vocab_file: vocab.txt
+  prefix_columns: []
+  train:
+    df_file: df_train.jsonl
+    text_file: texts_train.json
+    emb_file: emb_train.npy
+    bow_file: bow_train.npz
+  dev:
+    df_file: df_val.jsonl
+    text_file: texts_val.json
+    emb_file: emb_val.npy
+    bow_file: bow_val.npz
+  test:
+    df_file: df_test.jsonl
+    text_file: texts_test.json
+    emb_file: emb_test.npy
+    bow_file: bow_test.npz
+hh_rlhf:
+  dts_name: hh_rlhf
+  dts_path: /home/thiagodepaulo/exp/sae_stm/data/hh_rlhf
+  vocab_file: vocab.txt
+  prefix_columns: []
+  train:
+    df_file: df_train.jsonl
+    text_file: texts_train.json
+    emb_file: emb_train.npy
+    bow_file: bow_train.npz
+  dev:
+    df_file: df_val.jsonl
+    text_file: texts_val.json
+    emb_file: emb_val.npy
+    bow_file: bow_val.npz
+  test:
+    df_file: df_test.jsonl
+    text_file: texts_test.json
+    emb_file: emb_test.npy
+    bow_file: bow_test.npz
+pku:
+  dts_name: pku
+  dts_path: /home/thiagodepaulo/exp/sae_stm/data/pku
+  vocab_file: vocab.txt
+  prefix_columns: []
+  train:
+    df_file: df_train.jsonl
+    text_file: texts_train.json
+    emb_file: emb_train.npy
+    bow_file: bow_train.npz
+  dev:
+    df_file: df_val.jsonl
+    text_file: texts_val.json
+    emb_file: emb_val.npy
+    bow_file: bow_val.npz
+  test:
+    df_file: df_test.jsonl
+    text_file: texts_test.json
+    emb_file: emb_test.npy
+    bow_file: bow_test.npz
+reddit:
+  dts_name: reddit
+  dts_path: /home/thiagodepaulo/exp/sae_stm/data/reddit
+  vocab_file: vocab.txt
+  prefix_columns: []
+  train:
+    df_file: df_train.jsonl
+    text_file: texts_train.json
+    emb_file: emb_train.npy
+    bow_file: bow_train.npz
+  dev:
+    df_file: df_val.jsonl
+    text_file: texts_val.json
+    emb_file: emb_val.npy
+    bow_file: bow_val.npz
+  test:
+    df_file: df_test.jsonl
+    text_file: texts_test.json
+    emb_file: emb_test.npy
+    bow_file: bow_test.npz
+tulu:
+  dts_name: tulu
+  dts_path: /home/thiagodepaulo/exp/sae_stm/data/tulu
+  vocab_file: vocab.txt
+  prefix_columns: []
+  train:
+    df_file: df_train.jsonl
+    text_file: texts_train.json
+    emb_file: emb_train.npy
+    bow_file: bow_train.npz
+  dev:
+    df_file: df_val.jsonl
+    text_file: texts_val.json
+    emb_file: emb_val.npy
+    bow_file: bow_val.npz
+  test:
+    df_file: df_test.jsonl
+    text_file: texts_test.json
+    emb_file: emb_test.npy
+    bow_file: bow_test.npz
